@@ -1,5 +1,3 @@
-[Return Home](Home)
-
 SwingSane was initially conceived as a small project to add Linux scanner support to [FormReturn](https://www.formreturn.com).
 
 [JFreeSane](https://github.com/sjamesr/jfreesane) was chosen as the library to provide access to SANE backends due to its commercially friendly license and its excellent cross-platform SANE support.
@@ -10,4 +8,4 @@ As the code base for SwingSane grew, some of the shortcomings of SANE came to li
 
 SwingSane also provides Multicast DNS service searching through [JmDNS](http://jmdns.sourceforge.net/), and SANE authentication through JFreeSane.
 
-[Return Home](Home)
+[Return Home >>](Home)
